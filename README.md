@@ -1,2 +1,13 @@
-# snake-game-util-1
-A simple snake game project
+# Snake Game
+
+Classic snake game in Python using curses.
+
+Built with Python
+
+## Run
+
+```
+python snake.py
+```
+
+Use arrow keys to move. Press 'q' to quit.
